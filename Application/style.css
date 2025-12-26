@@ -1,0 +1,266 @@
+html{
+    scroll-behavior: smooth;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: inherit;
+    text-decoration: inherit;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+}
+
+/* Section */
+section{
+    scroll-margin-top: 80px;
+}
+
+/* Navbar */
+.container {
+    width: 100%;
+    height: 12vh;
+    margin: 0 auto;
+    padding: 0 20px;
+
+}
+
+header {
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #e74c3c;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+    color: black;
+}
+
+nav ul li:hover {
+    color: #ff8000;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.logo img {
+    height: 100px;  
+}
+
+.donate-btn {
+    background-color:#ff8000;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+.donate-btn:hover {
+    background-color: black; 
+    transition: 0.5s;
+}
+
+.btn i {
+    font-size: 1.3rem;
+    padding: 20px;
+    color: black;
+}
+
+.btn i:hover {
+    opacity: 0.7;
+    cursor: pointer;
+    transition: 0.3s;
+}  
+
+/* Application */
+.application{
+    height: 100vh;
+    background-color: #c2dded;
+    text-align: center;
+    padding: 200px 400px;
+    margin-top: 85px;
+    color: black;
+}
+
+.application p{
+    font-size: 1.5rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.next-btn{
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.application a{
+    display: inline-block;
+    background-color: #ff8000;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 25px;
+    font-size: 1.2rem;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+
+/* Footer Section */
+footer .container{
+    width: 100%;
+    background-color: white;
+    color: black;
+    padding: 20px;
+    height: auto;
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-content{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-logo{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    text-align: center;
+    max-width: 50%;
+}
+
+.footer-logo img {
+    width: 150px;
+    height: 150px;
+    margin-bottom: 10px;
+}
+
+.footer-logo p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: white;
+    margin-bottom: 20px;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.footer-links ul {
+    list-style: none;
+    gap: 15px;
+    padding: 0;
+}
+
+.footer-links ul li {
+    margin: 10px 0;
+    color: grey;
+}
+
+.footer-links ul li:hover {
+    color: #ff8000;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 10px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    margin-top: 20px;
+}
+
+.footer-social ul {
+    display: flex;
+    gap: 15px;
+    padding: 0;
+}
+
+.footer-social ul a {
+    color: black;
+    font-size: 1.5rem;
+    margin-top: 10px;
+    transition: color 0.3s ease;
+}
+
+.footer-social ul a:hover {
+    color: #ff8000;
+}
+
+.footer-contact h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.footer-contact input[type="email"] {
+    padding: 10px;
+    border-radius: 10px;
+    margin-right: 10px;
+    margin-top: 10px;
+    width: 200px;
+}
+
+.footer-contact .subscribe-btn {
+    background-color: #ff8000;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+.subscribe-btn:hover {
+    background-color: black; 
+    transition: 0.5s;
+}
+
+.application-content h3 {
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+.required {
+  color: red;
+}
+
+.option {
+  display: block;
+  margin: 12px 0;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.option input {
+  margin-right: 10px;
+}

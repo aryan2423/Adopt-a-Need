@@ -1,0 +1,29 @@
+{
+  "questions": [
+    {
+      "question": "Where do you currently reside?",
+      "options": [
+        "Peninsula (West Malaysia)",
+        "Borneo (East Malaysia)",
+        "Overseas",
+        "Prefer not to say"
+      ]
+    },
+    {
+      "question": "What is your marital status?",
+      "options": ["Single", "Married", "Divorced", "Widowed"]
+    },
+    {
+      "question": "Do you have prior experience raising a child?",
+      "options": ["Yes", "No", "Some experience", "Prefer not to say"]
+    },
+    {
+      "question": "Are you financially stable?",
+      "options": ["Yes", "No", "Somewhat", "Prefer not to say"]
+    },
+    {
+      "question": "Are you willing to undergo background checks?",
+      "options": ["Yes", "No", "Maybe", "Prefer not to say"]
+    }
+  ]
+}
